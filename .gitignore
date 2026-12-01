@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python & Tests cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
